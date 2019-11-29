@@ -1051,7 +1051,6 @@ Future<void> finishAuthControllerCompletion() async{
 | --- | --- | --- | --- |
 | clBackgroundImg | String | 图片路径 | 授权页-背景图片 |
 | 
- |  |  |  |
 | clNavigationBarHidden | Bool | true/false | 导航栏 是否隐藏 |
 | clNavigationBackgroundClear | Bool | true/false | 导航栏 背景透明 |
 | clNavigationBackBtnImage | String | 图片路径 | 导航栏左侧返回按钮图片 |
@@ -1064,15 +1063,14 @@ Future<void> finishAuthControllerCompletion() async{
 | clNavigationShadowImage | String | 图片路径 | 导航栏 导航栏底部分割线（图片 |
 | clNavigationBarStyle | Number | 枚举值 | UIBarStyleBlack |
 | 
- |  |  |  |
 | clLogoImage | String | 图片路径 | LOGO图片 |
 | clLogoCornerRadius | Number | float | LOGO图片 |
 | clLogoHiden | Bool | true/false | LOGO显隐 |
-|  |  |  |  |
+| 
 | clPhoneNumberColor | Array | [r,g,b,a] | 手机号颜色 |
 | clPhoneNumberFont | Number | float | 手机号字体 |
 | clPhoneNumberTextAlignment | Number | 枚举值 | 手机号对齐方式 |
-|  |  |  |  |
+|  
 | clLoginBtnText | String | text | 按一键登录钮文字 |
 | clLoginBtnTextColor | Array | [r,g,b,a] | 一键登录按钮文字颜色 |
 | clLoginBtnBgColor | Array | [r,g,b,a] | 一键登录按钮背景颜色 |
@@ -1082,7 +1080,7 @@ Future<void> finishAuthControllerCompletion() async{
 | clLoginBtnBorderColor | Array | [r,g,b,a] | 一键登录按钮边框颜色 |
 | clLoginBtnCornerRadius | Number | float | 一键登录按钮圆角 |
 | clLoginBtnBorderWidth | Number | float | 一键登录按钮边框 |
-|  |  |  |  |
+| 
 | clAppPrivacyColor | Array | [[r,g,b,a],[r,g,b,a]] | 隐私条款名称颜色：[基础文字颜色rgba,款颜色rgba] eg.[[1,0,1,1],[1,0.8,0.8,1]] |
 | clAppPrivacyTextFont | Number | float | 隐私条款文字字体 |
 | clAppPrivacyTextAlignment | Number | 枚举值 | 隐私条款文字对齐方式 |
@@ -1097,11 +1095,11 @@ Future<void> finishAuthControllerCompletion() async{
 | clAppPrivacyNormalDesTextThird | String | text | 描述文本三 default:"、" |
 | clAppPrivacyNormalDesTextFourth | String | text | 描述文本四 default: "并授权AppName使用认证服务" |
 | clAppPrivacyWebBackBtnImage | String | 图片路径 | 隐私协议WEB页面导航返回按钮图片 |
-|  |  |  |  |
+|  
 | clSloganTextFont | Number | float | 运营商品牌标签文字字体 |
 | clSloganTextColor | Array | [r,g,b,a] | 运营商品牌标签文字颜色 |
 | clSlogaTextAlignment | Number | 枚举值 | 运营商品牌标签文字对齐方式 |
-|  |  |  |  |
+| 
 | clCheckBoxHidden | Bool | true/false | 协议勾选框 |
 | clCheckBoxValue | Bool | true/false | 协议勾选框默认值（默认不选中 |
 | clCheckBoxSize | Array | [width,height] | 协议勾选框 尺寸 |
@@ -1110,20 +1108,20 @@ Future<void> finishAuthControllerCompletion() async{
 | clCheckBoxVerticalAlignmentToAppPrivacyCenterY | Bool | true/false | 协议勾选框 设置CheckBox顶部与隐私协议控件竖向中心对齐 |
 | clCheckBoxUncheckedImage | String | 图片路径 | 协议勾选框 非选中状态图片 |
 | clCheckBoxCheckedImage | String | 图片路径 | 协议勾选框 选中状态图片 |
-|  |  |  |  |
+|  
 | clLoadingSize | Array | [width,height] | Loading 大小 |
 | clLoadingCornerRadius | Number | float | Loading 圆角 |
 | clLoadingBackgroundColor | Array | [r,g,b,a] | Loading 背景色 |
 | clLoadingTintColor | Array | [r,g,b,a] | Loading Indicator渲染色 |
-|  |  |  |  |
+| 
 | shouldAutorotate | Bool | true/false | 是否支持自动旋转 |
 | supportedInterfaceOrientations | Number | 枚举值 | 支持方向 |
 | preferredInterfaceOrientationForPresentation | Number | 枚举值 | 默认方向 |
-|  |  |  |  |
+|  
 | clAuthTypeUseWindow | Bool | true/false | 以窗口方式显示 default is NO |
 | clAuthWindowCornerRadius | Number | float | 窗口圆角 |
 | clAuthWindowModalTransitionStyle | Number | 枚举值 | 弹出方式 |
-|  |  |  |  |
+|  
 | clOrientationLayOutPortrait | Object | CLOrientationLayOut | 布局类（竖屏） |
 | clOrientationLayOutLandscape | Object | CLOrientationLayOut | 布局类（横屏） |
 

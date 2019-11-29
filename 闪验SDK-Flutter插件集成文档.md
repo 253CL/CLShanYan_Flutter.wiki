@@ -1050,7 +1050,6 @@ Future<void> finishAuthControllerCompletion() async{
 | 配置字段名 | 类型 | 类型说明 | 描述 |
 | --- | --- | --- | --- |
 | clBackgroundImg | String | 图片路径 | 授权页-背景图片 |
-| 
 | clNavigationBarHidden | Bool | true/false | 导航栏 是否隐藏 |
 | clNavigationBackgroundClear | Bool | true/false | 导航栏 背景透明 |
 | clNavigationBackBtnImage | String | 图片路径 | 导航栏左侧返回按钮图片 |
